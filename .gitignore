@@ -24,3 +24,9 @@ src/make_response.py
 
 # Resubmission package for manuscript #12050 (contains confidential review text)
 JCLLT_12050_RESUBMISSION/
+JCLLT_12050_RESUBMISSION.zip
+
+# Second-round review of manuscript #12050 (confidential review text, unpublished manuscript copy)
+V_NEXT/12050 2nd Review Comments*
+V_NEXT/Response_to_Reviewers_Round2.*
+V_NEXT/manuscript/
