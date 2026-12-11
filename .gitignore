@@ -4,6 +4,7 @@
 !.env.example
 
 # Python
+.venv/
 __pycache__/
 *.pyc
 
@@ -24,3 +25,31 @@ src/make_response.py
 
 # Resubmission package for manuscript #12050 (contains confidential review text)
 JCLLT_12050_RESUBMISSION/
+JCLLT_12050_RESUBMISSION.zip
+
+# Second-round review of manuscript #12050 (confidential review text)
+V_NEXT/12050 2nd Review Comments*
+V_NEXT/Response_to_Reviewers_Round2.*
+V_NEXT/manuscript/*.fls
+V_NEXT/manuscript/*.fdb_latexmk
+
+# Second-round submission package (contains the confidential response letter)
+v_next_submit/
+
+# Local paper drafts, review notes, and publication tooling
+/paper/
+/revision/
+/V_NEXT/
+/JCLLIT_SUBMISSION/
+/jcllt/
+/v_final/
+/v_nov11/
+/recent_comments.txt
+/docs/ERRATA.md
+/docs/REANALYSIS.md
+/docs/RELATED_WORK_AUDIT.md
+/docs/README_corrected.md
+/src/make_bib_rev.py
+/src/make_figs.py
+/src/make_revision_tables.py
+/src/make_tables.py
