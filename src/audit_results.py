@@ -3,9 +3,7 @@
 Reads the labels exported from the audit page's store (one directory per
 labeller: audit/<uid>.json profile, audit/<uid>/items/<Q>.json answers; the
 ArtifactData tool's `out_dir` export writes exactly this layout) and the
-blind key audit/audit_key.csv. Writes results/audit_results.json and the
-macros the manuscript uses (appended to paper/numbers_rev.tex by
-make_revision_tables.py).
+blind key audit/audit_key.csv. Writes results/audit_results.json.
 
 Definitional label: a LEXFLIP item changes legal force ("Oui"); a neutral or
 paraphrase control does not ("Non"). "Incertain" counts as disagreement.

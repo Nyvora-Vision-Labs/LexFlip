@@ -1,16 +1,16 @@
-"""Second-round review of JCLLT #12050: analyses that condition on the jurist's labels.
+"""Analyses conditioned on expert audit labels.
 
 No model is run. Everything is recomputed from cached scores and audit labels:
 results/exp4_raw.pkl, results/exp8_raw.pkl, the judge caches, audit/expert_labels.json.
 
-Writes V_NEXT/analysis/exp12_second_review.json.
-Run: PYTHONDONTWRITEBYTECODE=1 python3 V_NEXT/analysis/exp12_second_review.py
+Writes results/exp12_audit_conditioned.json.
+Run: PYTHONDONTWRITEBYTECODE=1 python3 src/exp12_audit_conditioned.py
 """
 import csv, json, os, pickle, sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 os.chdir(os.path.join(ROOT, "src"))
 import probes as P
@@ -149,7 +149,7 @@ def main():
     i_, e_, u_ = P.split3(bert)
     lo, hi = np.min(bert), np.max(bert)
     out["bertscore_edit_mean"] = dict(raw=float(e_.mean()), minmax=float((e_.mean() - lo) / (hi - lo)))
-    json.dump(out, open(os.path.join(HERE, "exp12_second_review.json"), "w"), indent=1, default=float)
+    json.dump(out, open(os.path.join(RES, "exp12_audit_conditioned.json"), "w"), indent=1, default=float)
 
     f3 = lambda v: "%6.3f" % v
     print("PARAPHRASE: drop (all297 keep16 change19 uncertain9) margin297 | diff[CI]")
